@@ -1,0 +1,101 @@
+LabID,PatientsID,TestName,Result,NormalRange
+1,89,Hemoglobin,1.94,0.6-1.2
+2,3,Blood Pressure,189.1,150-200
+3,32,Blood Pressure,139.9,150-200
+4,98,Hemoglobin,1.35,0.6-1.2
+5,29,Blood Pressure,134.2,150-200
+6,83,Blood Sugar,119.1,150-200
+7,68,Blood Sugar,250.7,150-200
+8,67,Cholesterol,271.4,13-17
+9,6,Cholesterol,215.6,13-17
+10,58,Hemoglobin,1.66,0.6-1.2
+11,20,Blood Sugar,257.3,150-200
+12,19,Cholesterol,275.5,13-17
+13,35,Hemoglobin,1.94,0.6-1.2
+14,32,Creatinine,120/80,120/80
+15,31,Vitamin D,27.5,13-17
+16,44,Blood Pressure,171.9,150-200
+17,35,Cholesterol,162.2,13-17
+18,40,Vitamin D,18.3,13-17
+19,46,Hemoglobin,0.64,0.6-1.2
+20,29,Vitamin D,14.5,13-17
+21,35,Cholesterol,278.9,13-17
+22,51,Blood Sugar,244.3,150-200
+23,57,Blood Pressure,191.4,150-200
+24,72,Creatinine,110/70,120/80
+25,73,Hemoglobin,1.09,0.6-1.2
+26,4,Hemoglobin,1.16,0.6-1.2
+27,55,Hemoglobin,1.45,0.6-1.2
+28,25,Blood Pressure,132.6,150-200
+29,90,Creatinine,130/90,120/80
+30,4,Blood Sugar,85.8,150-200
+31,22,Hemoglobin,0.77,0.6-1.2
+32,94,Creatinine,110/70,120/80
+33,32,Cholesterol,213.7,13-17
+34,14,Blood Pressure,137.2,150-200
+35,32,Vitamin D,13.9,13-17
+36,2,Blood Pressure,103,150-200
+37,53,Hemoglobin,1.54,0.6-1.2
+38,15,Cholesterol,274.9,13-17
+39,2,Hemoglobin,0.62,0.6-1.2
+40,11,Hemoglobin,1.05,0.6-1.2
+41,44,Hemoglobin,1.02,0.6-1.2
+42,68,Blood Pressure,108.9,150-200
+43,39,Creatinine,110/70,120/80
+44,53,Hemoglobin,1.66,0.6-1.2
+45,37,Creatinine,130/90,120/80
+46,99,Vitamin D,24.5,13-17
+47,72,Hemoglobin,0.57,0.6-1.2
+48,37,Blood Pressure,127.4,150-200
+49,28,Creatinine,125/85,120/80
+50,59,Vitamin D,24,13-17
+51,37,Vitamin D,11.3,13-17
+52,5,Hemoglobin,0.65,0.6-1.2
+53,4,Cholesterol,168.3,13-17
+54,47,Vitamin D,14.9,13-17
+55,42,Blood Pressure,101.8,150-200
+56,45,Vitamin D,22.6,13-17
+57,76,Creatinine,110/70,120/80
+58,98,Creatinine,125/85,120/80
+59,80,Creatinine,110/70,120/80
+60,50,Cholesterol,257.5,13-17
+61,91,Blood Sugar,118.3,150-200
+62,62,Creatinine,110/70,120/80
+63,85,Creatinine,125/85,120/80
+64,54,Hemoglobin,1.81,0.6-1.2
+65,67,Vitamin D,13.9,13-17
+66,92,Hemoglobin,1.79,0.6-1.2
+67,79,Creatinine,125/85,120/80
+68,91,Hemoglobin,1.83,0.6-1.2
+69,70,Blood Sugar,209.5,150-200
+70,84,Blood Pressure,168.3,150-200
+71,81,Hemoglobin,1,0.6-1.2
+72,52,Blood Pressure,120.3,150-200
+73,99,Hemoglobin,1.99,0.6-1.2
+74,56,Blood Pressure,111.4,150-200
+75,64,Blood Sugar,185.7,150-200
+76,48,Blood Pressure,178.7,150-200
+77,36,Creatinine,130/90,120/80
+78,27,Blood Sugar,262,150-200
+79,41,Creatinine,125/85,120/80
+80,69,Hemoglobin,1.75,0.6-1.2
+81,11,Creatinine,125/85,120/80
+82,9,Blood Pressure,173.4,150-200
+83,63,Blood Sugar,191.9,150-200
+84,9,Hemoglobin,0.76,0.6-1.2
+85,97,Vitamin D,29,13-17
+86,82,Vitamin D,18.9,13-17
+87,71,Cholesterol,153.2,13-17
+88,6,Vitamin D,19.2,13-17
+89,26,Creatinine,120/80,120/80
+90,85,Hemoglobin,0.61,0.6-1.2
+91,87,Blood Sugar,146.5,150-200
+92,57,Blood Pressure,170.9,150-200
+93,75,Creatinine,130/90,120/80
+94,73,Vitamin D,17.6,13-17
+95,86,Cholesterol,252.5,13-17
+96,49,Blood Pressure,198.6,150-200
+97,4,Blood Pressure,149.7,150-200
+98,1,Vitamin D,19.5,13-17
+99,51,Vitamin D,29.3,13-17
+100,60,Vitamin D,16.1,13-17
